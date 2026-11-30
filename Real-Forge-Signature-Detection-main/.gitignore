@@ -1,0 +1,26 @@
+
+# Python virtual environment
+venv/
+.venv/
+env/
+
+# Python cache
+__pycache__/
+*.pyc
+
+
+Converted_Signatures/
+# Local datasets and signature images
+Dataset/
+MySignatures/
+signatures_keer/
+
+# Local uploaded files
+uploads/
+
+# IDE files
+.vscode/
+
+# Operating system files
+.DS_Store
+Thumbs.db

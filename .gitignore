@@ -1,0 +1,15 @@
+venv/
+.venv/
+env/
+__pycache__/
+*.pyc
+Converted_Signatures/
+Dataset/
+MySignatures/
+signatures_keer/
+uploads/
+.vscode/
+.DS_Store
+Thumbs.db
+*.h5
+*.keras

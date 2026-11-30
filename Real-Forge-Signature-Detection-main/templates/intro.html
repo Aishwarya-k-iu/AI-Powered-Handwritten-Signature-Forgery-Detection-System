@@ -1,0 +1,149 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Mini Project Presentation</title>
+
+  <style>
+    body {
+      margin: 0;
+      font-family: 'Times New Roman', serif;
+      background-color: #a3c6db; /* Light steel blue */
+      color: #001f3f;
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      height: 100vh;
+    }
+
+    .container {
+      width: 85%;
+      max-width: 1000px;
+      background-color: #a3c6db;
+      border-radius: 10px;
+      box-shadow: 0 4px 15px rgba(0, 0, 0, 0.2);
+      padding: 40px 60px;
+      text-align: left;
+    }
+
+    .header {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+    }
+
+    .logo img {
+      width: 120px;
+      height: auto;
+      border-radius: 8px;
+    }
+
+    .college-info {
+      flex: 1;
+      text-align: center;
+    }
+
+    .college-info h1 {
+      font-size: 26px;
+      font-weight: bold;
+      margin: 0;
+      color: #000c3f;
+    }
+
+    .college-info h2 {
+      font-size: 18px;
+      margin: 5px 0;
+      color: #0b2545;
+      font-style: italic;
+    }
+
+    .project-info {
+      background-color: #325a78; /* dark blue strip */
+      color: white;
+      padding: 15px 25px;
+      border-radius: 6px;
+      margin: 25px 0;
+    }
+
+    .project-info h3 {
+      margin: 10px 0;
+      font-size: 20px;
+    }
+
+    .sdg {
+      margin-top: 10px;
+    }
+
+    .team {
+      margin-top: 30px;
+      font-size: 17px;
+    }
+
+    .team strong {
+      color: #001a33;
+    }
+
+    .next-button {
+      display: block;
+      margin: 40px auto 0;
+      background-color: #007bff;
+      color: white;
+      border: none;
+      padding: 12px 28px;
+      font-size: 16px;
+      border-radius: 6px;
+      cursor: pointer;
+      text-decoration: none;
+      text-align: center;
+      transition: background-color 0.3s ease;
+    }
+
+    .next-button:hover {
+      background-color: #0056b3;
+    }
+  </style>
+</head>
+
+<body>
+  <div class="container">
+
+    <!-- HEADER SECTION -->
+    <div class="header">
+      <div class="logo">
+        <!-- Make sure logo file is in /static folder -->
+        <img src="{{ url_for('static', filename='college_logo.png') }}" alt="College Logo">
+      </div>
+
+      <div class="college-info">
+        <h1>GLOBAL ACADEMY OF TECHNOLOGY</h1>
+        <h2>Department of Information Science & Engineering</h2>
+        <h3 style="color:#000c3f; margin-top:10px;">Mini Project Presentation</h3>
+      </div>
+    </div>
+
+    <!-- PROJECT SECTION -->
+    <div class="project-info">
+      <h3><strong>Title of the Project:</strong> AI-Powered Handwritten Signature Forgery Detection System</h3>
+      <div class="sdg">
+        <h3><strong>SDG:</strong></h3>
+        <p>SDG 9 – Secure & Innovative AI Authentication</p>
+        <p>SDG 16 – Prevent Forgery & Strengthen Trust</p>
+      </div>
+    </div>
+
+    <!-- TEAM SECTION -->
+    <div class="team">
+      <h3><strong>Presented By:</strong></h3>
+      <p>Aishwarya K (1GA23IS193)</p>
+      <p>Prema L (1GA24IS412)</p>
+      <p>Chandana R (1GA24IS405)</p>
+      <p>Ananya Ram J (1GA24IS402)</p>
+    </div>
+
+    <!-- NEXT BUTTON -->
+    <a href="{{ url_for('main_page') }}" class="next-button">Next →</a>
+
+  </div>
+</body>
+</html>
