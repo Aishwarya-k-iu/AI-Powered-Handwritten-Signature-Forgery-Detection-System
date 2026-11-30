@@ -140,8 +140,8 @@ Expand dataset with more signature samples.
 
 🧑‍💻 Author
 
-Izumi Q
-AI Enthusiast | Deep Learning Developer
+Aishwarya k
+Deep Learning Developer
 📧 aishwaryakhushi19@gmail.com
 
 9. 🏁 Acknowledgment
