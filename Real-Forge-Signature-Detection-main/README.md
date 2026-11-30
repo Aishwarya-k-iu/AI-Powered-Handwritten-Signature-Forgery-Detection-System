@@ -140,8 +140,7 @@ Expand dataset with more signature samples.
 
 🧑‍💻 Author
 
-Aishwarya k
-Deep Learning Developer
+Aishwarya k |
 📧 aishwaryakhushi19@gmail.com
 
 9. 🏁 Acknowledgment
